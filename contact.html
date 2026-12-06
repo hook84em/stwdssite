@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | STWDS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">STWDS</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="hamburger">&#9776;</div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Request a Quote</h1>
+    </section>
+    <section class="content">
+      <form class="quote-form">
+        <fieldset>
+          <legend>Contact Information</legend>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="service">Service Needed</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option value="plant">Plant Inspection</option>
+            <option value="power">Power Line Survey</option>
+            <option value="coast">Coastline Monitoring</option>
+          </select>
+
+          <label for="message">Project Details</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+
+          <button type="submit">Submit Request</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 South Texas Working Drone Solutions. Corpus Christi, TX</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
